@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>热点新闻</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="title">热点新闻</h1>
+    </header>
+    
+    <main class="main">
+        <!-- 筛选区域 -->
+        <section class="filter-section">
+            <div class="filter-group">
+                <label for="region">地区：</label>
+                <select id="region" class="filter-select">
+                    <option value="">全部</option>
+                    <option value="亚洲">亚洲</option>
+                    <option value="欧洲">欧洲</option>
+                    <option value="北美洲">北美洲</option>
+                    <option value="南美洲">南美洲</option>
+                    <option value="非洲">非洲</option>
+                    <option value="大洋洲">大洋洲</option>
+                    <option value="南极洲">南极洲</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="field">领域：</label>
+                <select id="field" class="filter-select">
+                    <option value="">全部</option>
+                    <option value="科技">科技</option>
+                    <option value="财经">财经</option>
+                    <option value="体育">体育</option>
+                    <option value="娱乐">娱乐</option>
+                    <option value="教育">教育</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="industry">行业：</label>
+                <select id="industry" class="filter-select">
+                    <option value="">全部</option>
+                    <option value="互联网">互联网</option>
+                    <option value="金融">金融</option>
+                    <option value="制造业">制造业</option>
+                    <option value="医疗">医疗</option>
+                    <option value="媒体">媒体</option>
+                </select>
+            </div>
+        </section>
+        
+        <!-- 新闻列表 -->
+        <section class="news-list" id="newsList">
+            <!-- 新闻卡片将通过JavaScript动态生成 -->
+        </section>
+        
+        <!-- 新闻详情 -->
+        <section class="news-detail" id="newsDetail" style="display: none;">
+            <button class="back-btn" id="backBtn">返回列表</button>
+            <div class="detail-content" id="detailContent">
+                <!-- 新闻详情将通过JavaScript动态生成 -->
+            </div>
+            
+            <!-- 关联新闻 -->
+            <div class="related-news">
+                <h3>关联新闻</h3>
+                <ul class="related-list" id="relatedList">
+                    <!-- 关联新闻将通过JavaScript动态生成 -->
+                </ul>
+            </div>
+        </section>
+    </main>
+    
+    <!-- 高斯模糊背景 -->
+    <div class="blur-background" id="blurBackground"></div>
+    
+    <!-- 原文模态框 -->
+    <div class="modal" id="originalModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>原文内容</h3>
+                <button class="close-btn" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- 原文内容将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </div>
+    
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
